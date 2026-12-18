@@ -1,0 +1,167 @@
+{
+  "schema": "proof-of-nothing-evidence-manifest-v1",
+  "caseId": "PON-ARCHIVE-2026-MINGHUAQU-CLAUDE",
+  "generatedAtIso": "2026-12-11T10:35:00Z",
+  "merkleRootSha256": "142464f48e67647e8bba4d3e58048fcebd01ecd0c8cc62e35dc34ac2782422a1",
+  "totalExhibits": 15,
+  "soundness": {
+    "proofCount": 5,
+    "roundsPerProof": 12,
+    "totalMpcRounds": 60,
+    "singleProofSoundnessError": 0.007707346629258934,
+    "combinedSoundnessError": 2.7197216389364227e-11,
+    "combinedForgeOddsDenominator": 36768468717,
+    "p256SecurityBits": 128,
+    "leakedSecretBytes": 0,
+    "merkleRootSha256": "142464f48e67647e8bba4d3e58048fcebd01ecd0c8cc62e35dc34ac2782422a1"
+  },
+  "exhibits": [
+    {
+      "path": "evidence/captures/filippo-seeds-bounty.html",
+      "category": "capture-html",
+      "exhibitCode": "EXHIBIT A",
+      "description": "Filippo Valsorda — NIST Elliptic Curves Seeds Bounty (Oct 5, 2023) — Verbatim raw HTML capture",
+      "sourceUrl": "https://words.filippo.io/seeds-bounty/",
+      "byteLength": 21427,
+      "sha256Hex": "d0f8699bda0707a9e83c34cd43bc1e8e569c5e34a3c755083adf33d31004d83d",
+      "blake3Hex": "e1d75d35bf045d022a1975010ed70176e964c7f352d07afb3ac15e299992461e"
+    },
+    {
+      "path": "evidence/captures/filippo-seeds-bounty.txt",
+      "category": "capture-text",
+      "exhibitCode": "EXHIBIT A",
+      "description": "Filippo Valsorda — NIST Elliptic Curves Seeds Bounty (Oct 5, 2023) — Rendered DOM plain-text transcript",
+      "sourceUrl": "https://words.filippo.io/seeds-bounty/",
+      "byteLength": 10923,
+      "sha256Hex": "6799a7eaa3c775ccb6165e992a6e6491dbfa07af87e3b796bebf56c47674cb31",
+      "blake3Hex": "1a172548dc2f756e44e35e04bf67c181bacf02b1bd84512fb4e7871f7b20dd23"
+    },
+    {
+      "path": "evidence/captures/filippo-seeds-bounty.png",
+      "category": "capture-png",
+      "exhibitCode": "EXHIBIT A",
+      "description": "Filippo Valsorda — NIST Elliptic Curves Seeds Bounty (Oct 5, 2023) — Full-page headless Chromium visual screenshot",
+      "sourceUrl": "https://words.filippo.io/seeds-bounty/",
+      "byteLength": 849410,
+      "sha256Hex": "fb832d7561cb75c3359bdb7008b81ce2c129966f8cd80626929c45049afddf8b",
+      "blake3Hex": "2528b268a8e89da3d26f6316cabddc68cb8019926564e9d5207a39491adef40a"
+    },
+    {
+      "path": "evidence/captures/filippo-seeds-bounty.headers.txt",
+      "category": "capture-headers",
+      "exhibitCode": "EXHIBIT A",
+      "description": "Filippo Valsorda — NIST Elliptic Curves Seeds Bounty (Oct 5, 2023) — HTTP response headers at capture",
+      "sourceUrl": "https://words.filippo.io/seeds-bounty/",
+      "byteLength": 313,
+      "sha256Hex": "7c798413404a55c17a40228072d68faff33e85e7618e0d47c16c07559e43435d",
+      "blake3Hex": "768440ebe2fd0206c91f43989365490f3755d77ab976344c65e86f970e05c284"
+    },
+    {
+      "path": "evidence/captures/saweis-nist-curve-seed-origins.html",
+      "category": "capture-html",
+      "exhibitCode": "EXHIBIT B",
+      "description": "Stephen A. Weis — How were the NIST ECDSA curve parameters generated? (2023/2024/2026) — Verbatim raw HTML capture",
+      "sourceUrl": "https://saweis.net/posts/nist-curve-seed-origins.html",
+      "byteLength": 25781,
+      "sha256Hex": "8218c3c2f16435884691767b6d0259bf41e25819bca91a92d688cd41d8fb4ede",
+      "blake3Hex": "501f97e84f0572bd7430d0c48b86e5603db2fdcb88ae31f0996302cce5d6db1b"
+    },
+    {
+      "path": "evidence/captures/saweis-nist-curve-seed-origins.txt",
+      "category": "capture-text",
+      "exhibitCode": "EXHIBIT B",
+      "description": "Stephen A. Weis — How were the NIST ECDSA curve parameters generated? (2023/2024/2026) — Rendered DOM plain-text transcript",
+      "sourceUrl": "https://saweis.net/posts/nist-curve-seed-origins.html",
+      "byteLength": 19078,
+      "sha256Hex": "6a85706744e40130525b7fe14acfecf61f752b68306801a37d7b72dd09d0fafc",
+      "blake3Hex": "cdca7ec8b130593bba43692404137254358cb347f1f13e5fa0357f4cc00020b3"
+    },
+    {
+      "path": "evidence/captures/saweis-nist-curve-seed-origins.png",
+      "category": "capture-png",
+      "exhibitCode": "EXHIBIT B",
+      "description": "Stephen A. Weis — How were the NIST ECDSA curve parameters generated? (2023/2024/2026) — Full-page headless Chromium visual screenshot",
+      "sourceUrl": "https://saweis.net/posts/nist-curve-seed-origins.html",
+      "byteLength": 2197941,
+      "sha256Hex": "050305ecae24f8d99d9a4b473aabd18595bec6d1d4cf06a396e61cd9c6364d40",
+      "blake3Hex": "6e84c8f78bc0e67b6f9efd06c6d31923a1b44dcfe2b922596c43d7eecba84dc3"
+    },
+    {
+      "path": "evidence/captures/saweis-nist-curve-seed-origins.headers.txt",
+      "category": "capture-headers",
+      "exhibitCode": "EXHIBIT B",
+      "description": "Stephen A. Weis — How were the NIST ECDSA curve parameters generated? (2023/2024/2026) — HTTP response headers at capture",
+      "sourceUrl": "https://saweis.net/posts/nist-curve-seed-origins.html",
+      "byteLength": 691,
+      "sha256Hex": "9187d2a3d9c8c6a15b4beb4d8827fcf43dc20720517426da7b6307d403597c12",
+      "blake3Hex": "828094c4dbf614b0c2c981ff83df71e23d9eae110bda4548978b6991b8347d5e"
+    },
+    {
+      "path": "evidence/captures/anthropic-ecdsa-curve-origins.html",
+      "category": "capture-html",
+      "exhibitCode": "EXHIBIT C",
+      "description": "Anthropic Frontier Red Team — Claude reveals ECDSA curve origins (Oct 16, 2026) — Verbatim raw HTML capture",
+      "sourceUrl": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "byteLength": 204951,
+      "sha256Hex": "cf3bb367e8e7b4cec1e15c5e58075eff73180f20088c49a25010d3e4bbcf4356",
+      "blake3Hex": "dec84a8ef8baadbb35fbc3493b92306e54972fe742c5822d469a214d18b05823"
+    },
+    {
+      "path": "evidence/captures/anthropic-ecdsa-curve-origins.txt",
+      "category": "capture-text",
+      "exhibitCode": "EXHIBIT C",
+      "description": "Anthropic Frontier Red Team — Claude reveals ECDSA curve origins (Oct 16, 2026) — Rendered DOM plain-text transcript",
+      "sourceUrl": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "byteLength": 16692,
+      "sha256Hex": "cc5057e33eba7a3ec5e1b9bee1063b51517145a995629a9ba00ac006bcd93bad",
+      "blake3Hex": "aacc4f46ddda96669b863c519b11044403769da723b74ec5dc1b6d6e89828d5b"
+    },
+    {
+      "path": "evidence/captures/anthropic-ecdsa-curve-origins.png",
+      "category": "capture-png",
+      "exhibitCode": "EXHIBIT C",
+      "description": "Anthropic Frontier Red Team — Claude reveals ECDSA curve origins (Oct 16, 2026) — Full-page headless Chromium visual screenshot",
+      "sourceUrl": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "byteLength": 1953550,
+      "sha256Hex": "c4a9a25864f5254ba33e67d846ba5161fec660acbd17c4869104ed24e2661902",
+      "blake3Hex": "abe7641f4a50bcde87c2b6e3a2d23ba047cbd8a66e54da49b63812433ae054fa"
+    },
+    {
+      "path": "evidence/captures/anthropic-ecdsa-curve-origins.headers.txt",
+      "category": "capture-headers",
+      "exhibitCode": "EXHIBIT C",
+      "description": "Anthropic Frontier Red Team — Claude reveals ECDSA curve origins (Oct 16, 2026) — HTTP response headers at capture",
+      "sourceUrl": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "byteLength": 2797,
+      "sha256Hex": "85ffdfbb65cc48104edc8d4d494fa163114dffa93943fd8d1d75c6e007f03101",
+      "blake3Hex": "4b05ed129cac268e8c31cad5ee7a8ceb53c85fb67d4e95adaa8524a6f11a9b88"
+    },
+    {
+      "path": "evidence/minghuaqu-14-curves.json",
+      "category": "dataset",
+      "exhibitCode": "EXHIBIT D",
+      "description": "All 14 ANSI X9.62 binary-field curves embedding ASCII \"MinghuaQu\" (4D696E676875615175)",
+      "byteLength": 4872,
+      "sha256Hex": "b59792ba5f8c73ca9aca0e6ad28e6ecf13b03045d3acb71519fc4465894c85d2",
+      "blake3Hex": "875e721189269962368e9397c465058b87c940cb1fe79b488002fb80bb89fd07"
+    },
+    {
+      "path": "evidence/nist-fips186-2-audit.json",
+      "category": "dataset",
+      "exhibitCode": "EXHIBIT E",
+      "description": "Independent FIPS 186-2 / FIPS 186-4 verification of P-192..P-521 (b^2*c == -27 mod p)",
+      "byteLength": 2680,
+      "sha256Hex": "d1f12665e70899fdd7f050d52aa3d63f6cca24be4ba034f2b140198a1ccf47b4",
+      "blake3Hex": "3c1b3acc183415745e15adbe5a0e6680a6e2e27a7fae83833178234acb8d9228"
+    },
+    {
+      "path": "evidence/ARCHIVAL_RECORD.md",
+      "category": "archival-record",
+      "exhibitCode": "MASTER RECORD",
+      "description": "Comprehensive Archival Record of Fraud & Cicada1033 Key-Ownership Proof",
+      "byteLength": 19534,
+      "sha256Hex": "424365b2a4263754a944f0bebfdac267ead14e56bbeccd85342e23404e405be5",
+      "blake3Hex": "3529e62bca8fe5af069d111509ef3dc2642241da2ea4ff21f8da1de4b4cb31f5"
+    }
+  ]
+}

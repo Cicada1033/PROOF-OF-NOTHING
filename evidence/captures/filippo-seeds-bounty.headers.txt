@@ -1,0 +1,10 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+date: Fri, 11 Dec 2026 10:34:33 GMT
+server: Fly/713e6159e (2026-12-10)
+via: 2 fly.io, 2 fly.io
+fly-request-id: 01M9JAPF8FYHAGZXAEX2B9EDRP-ewr
+

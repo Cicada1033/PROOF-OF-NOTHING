@@ -1,0 +1,16 @@
+{
+  "filename": "PROOF-OF-NOTHING-complete-package.zip",
+  "architect": "iO33",
+  "btcTipAddress": "1AK9GWDLoddK9gv89o8YVjz4mLrgFjVyZC",
+  "generatedAtIso": "2026-12-18T22:57:08.458Z",
+  "byteLength": 7375600,
+  "sha256Hex": "a09a17d2f1567bf3fb83b16ce3ede6a5821476ff4e182227125d738825181ef9",
+  "blake3Hex": "316100acc8ee250a9d7f08ef5f66f9f95e0b8115de6057b2631628764a9e09fd",
+  "fileCount": 82,
+  "githubPagesRepo": "sha-256",
+  "githubPagesPaths": [
+    "Path A: GitHub Actions (.github/workflows/deploy-pages.yml -> dist/ with 404.html SPA fallback)",
+    "Path B: Local Dynamic-Port Runner (node runner/local-server.mjs)",
+    "Path C: Standalone Air-Gapped PROOF-OF-NOTHING.html"
+  ]
+}

@@ -1,0 +1,122 @@
+name: Build Signed & Checksummed Cross-Platform Releases
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository (SHA-1 & SHA-256 compatible)
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          AUTH_HEADER=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')
+          git -c protocol.version=2 \
+            -c http.extraheader="AUTHORIZATION: basic ${AUTH_HEADER}" \
+            clone --depth=1 --no-tags --branch "${GITHUB_REF_NAME}" \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install, sanitize, generate icon, and build Windows native .exe
+        shell: pwsh
+        run: |
+          npm install
+          npm run sanitize:check
+          npx tsx scripts/generate-app-icon.ts
+          npm run build
+          pwsh -File desktop/build-win-exe.ps1
+          Compress-Archive -Path releases/proof-of-nothing-win-x64.exe,runner,dist,assets,proofs,bundle,manifest.json,CHECKSUMS.sha256,CHECKSUMS.blake3 -DestinationPath releases/proof-of-nothing-win-x64-signed.zip -Force
+
+      - name: Upload Windows release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-windows-x64
+          path: |
+            releases/proof-of-nothing-win-x64.exe
+            releases/proof-of-nothing-win-x64-signed.zip
+
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository (SHA-1 & SHA-256 compatible)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          AUTH_HEADER=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')
+          git -c protocol.version=2 \
+            -c http.extraheader="AUTHORIZATION: basic ${AUTH_HEADER}" \
+            clone --depth=1 --no-tags --branch "${GITHUB_REF_NAME}" \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build macOS Universal binary and .app bundle
+        run: |
+          npm install
+          npm run sanitize:check
+          npx tsx scripts/generate-app-icon.ts
+          npm run build
+          mkdir -p releases/PROOF-OF-NOTHING.app/Contents/MacOS releases/PROOF-OF-NOTHING.app/Contents/Resources
+          clang -O2 -arch x86_64 -arch arm64 desktop/native/unix_launcher.c -o releases/PROOF-OF-NOTHING.app/Contents/MacOS/proof-of-nothing-macos
+          cp desktop/macos/Info.plist releases/PROOF-OF-NOTHING.app/Contents/Info.plist
+          cp -R runner dist assets proofs bundle manifest.json CHECKSUMS.sha256 CHECKSUMS.blake3 releases/PROOF-OF-NOTHING.app/Contents/Resources/
+          tar -czf releases/proof-of-nothing-macos-universal.tar.gz -C releases PROOF-OF-NOTHING.app
+
+      - name: Upload macOS release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-macos-universal
+          path: releases/proof-of-nothing-macos-universal.tar.gz
+
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (SHA-1 & SHA-256 compatible)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          AUTH_HEADER=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')
+          git -c protocol.version=2 \
+            -c http.extraheader="AUTHORIZATION: basic ${AUTH_HEADER}" \
+            clone --depth=1 --no-tags --branch "${GITHUB_REF_NAME}" \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify ZKP proofs and build Linux ELF + source release
+        run: |
+          npm install
+          npm run sanitize:check
+          node scripts/verify.mjs
+          npm run release
+          sha256sum -c SHA256SUMS
+
+      - name: Upload Linux & source artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-linux-and-source
+          path: |
+            releases/proof-of-nothing-linux-x64
+            releases/proof-of-nothing-linux-x64.tar.gz
+            releases/proof-of-nothing-source.tar.gz
+            SHA256SUMS

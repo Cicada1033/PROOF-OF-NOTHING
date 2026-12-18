@@ -1,0 +1,122 @@
+{
+  "schema": "proof-of-nothing-release-manifest/v1",
+  "architect": "iO33",
+  "btcTipAddress": "1AK9GWDLoddK9gv89o8YVjz4mLrgFjVyZC",
+  "githubPagesRepository": "sha-256",
+  "generatedAtIso": "2026-12-18T22:57:08.458Z",
+  "merkleRootSha256": "142464f48e67647e8bba4d3e58048fcebd01ecd0c8cc62e35dc34ac2782422a1",
+  "sanitizationPassed": true,
+  "sha256SumsPath": "SHA256SUMS",
+  "artifacts": [
+    {
+      "id": "windows-exe",
+      "platform": "Windows (x64 PE32+ .exe)",
+      "title": "Self-Contained 1:1 Windows x64 GUI Executable (.exe)",
+      "relPath": "releases/proof-of-nothing-win-x64.exe",
+      "kind": "binary",
+      "notes": "PE32+ AMD64 WINDOWS_GUI binary (0x00cda423) containing a 1:1 copy of the full interactive app, all 3 archival web captures (PNG + HTML + transcripts), SQLite 3 WASM, all 5 ZKP proofs, and multi-resolution app-icon.ico (.rsrc).",
+      "byteLength": 13472256,
+      "sha256Hex": "204c405cae2a7012ea819337812acc61e7877be8f47e332bd8578ece807af5a9",
+      "blake3Hex": "f115986b8150abfcdaf811ba26c1391e3db05b952cf40fbd030fc44a325693c1"
+    },
+    {
+      "id": "standalone-1to1-html",
+      "platform": "Standalone 1:1 App HTML",
+      "title": "Self-Contained 1:1 Full Interactive App + Evidence Vault (.html)",
+      "relPath": "releases/proof-of-nothing-app-bundle.html",
+      "kind": "html",
+      "notes": "Single-file zero-CORS classic-script HTML containing the exact 1:1 React GUI, all evidence captures, PNG screenshots, SQLite 3 WASM, and all 5 ZKP proofs embedded inline.",
+      "byteLength": 13465743,
+      "sha256Hex": "f84136e53aedebbd6ae515072f704730b5ae364182e6aad1b9e08728525965b5",
+      "blake3Hex": "1b603764f894c3bf82e0ba1e93e0d4b402072e5f7552b1dab23e1669cda900c8"
+    },
+    {
+      "id": "linux-elf",
+      "platform": "Linux (x64 ELF)",
+      "title": "Native Linux x64 Executable Binary",
+      "relPath": "releases/proof-of-nothing-linux-x64",
+      "kind": "binary",
+      "notes": "Compiled native ELF binary with dual-loopback (127.0.0.1 & ::1) dynamic port discovery.",
+      "byteLength": 16992,
+      "sha256Hex": "b0edd01e8708304709cd39374fec6a4f66076e595b6d0b046ac3a61917794586",
+      "blake3Hex": "fdff267f1aaac2c5a348ba638b77d4257077845eb64db554321983c99997c188"
+    },
+    {
+      "id": "linux-bundle",
+      "platform": "Linux (x64)",
+      "title": "Linux x64 Complete Desktop & CLI Bundle (.tar.gz)",
+      "relPath": "releases/proof-of-nothing-linux-x64.tar.gz",
+      "kind": "archive",
+      "notes": "Includes native ELF binary, local runner, compiled GUI, icon, and all 5 ZKP proofs.",
+      "byteLength": 11091762,
+      "sha256Hex": "bb4112624e9b720eecdff2ae19e934420a1368575e5eef8b9b1f2c4edc489f52",
+      "blake3Hex": "8ddb2c06e38e9e0ec68775aceb26fb581261e2e21ceaba05c24d62b00072334b"
+    },
+    {
+      "id": "windows-shell",
+      "platform": "Windows (x64)",
+      "title": "Windows Native Windowed Desktop Shell + Bundled .ico (.zip)",
+      "relPath": "releases/proof-of-nothing-win-x64-shell.zip",
+      "kind": "archive",
+      "notes": "Includes WinDesktopShell.cs, build-win-exe.ps1 (/win32icon:assets\\app-icon.ico + Authenticode), local runner, and compiled GUI. Signed .exe built in CI on windows-latest.",
+      "byteLength": 20061887,
+      "sha256Hex": "d47cbf218f85bd6a0e65a2f3f66399069f2436022258873b65d8ca230a7bf8f7",
+      "blake3Hex": "81b1eabe4f7f64b00afb057eb277536919755b25497738d93f1906ba13694b18"
+    },
+    {
+      "id": "macos-bundle",
+      "platform": "macOS (Universal)",
+      "title": "macOS .app Bundle + Native Launcher (.tar.gz)",
+      "relPath": "releases/proof-of-nothing-macos-universal.tar.gz",
+      "kind": "archive",
+      "notes": "Includes PROOF-OF-NOTHING.app Info.plist, unix_launcher.c, local runner, compiled GUI, and icon.",
+      "byteLength": 11090078,
+      "sha256Hex": "1a30449f9e64f9a8bf17b3d3e2b3b4abc734c7bec50e79a95dc410306083bdfc",
+      "blake3Hex": "e5270b4e74b2d0132e4a70e918f09aa3a45d662119e6fb4a7907c423768267ae"
+    },
+    {
+      "id": "git-source",
+      "platform": "Cross-Platform Git Source",
+      "title": "Git-Compatible Source & Evidence Release Bundle (.tar.gz)",
+      "relPath": "releases/proof-of-nothing-source.tar.gz",
+      "kind": "source",
+      "notes": "Clean sanitized source tree ready for SHA-1 or SHA-256 Git repositories and GitHub Pages.",
+      "byteLength": 6523722,
+      "sha256Hex": "23a5a340a0a19aaac25b9e3b8e001f624e29fb683a8bd75ec31c5a84ce30c1c5",
+      "blake3Hex": "03b3db1357da69996a235c6a11694febce3663b9c52d9400b92e8cff53bd528a"
+    },
+    {
+      "id": "complete-zip",
+      "platform": "Master Evidence Archive",
+      "title": "Complete Evidence & Verification Package (.zip)",
+      "relPath": "PROOF-OF-NOTHING-complete-package.zip",
+      "kind": "archive",
+      "notes": "Deduplicated master archive with all 5 ZKP proofs, verbatim captures, and GitHub Pages workflows.",
+      "byteLength": 7375600,
+      "sha256Hex": "a09a17d2f1567bf3fb83b16ce3ede6a5821476ff4e182227125d738825181ef9",
+      "blake3Hex": "316100acc8ee250a9d7f08ef5f66f9f95e0b8115de6057b2631628764a9e09fd"
+    },
+    {
+      "id": "offline-html",
+      "platform": "Air-Gapped Browser",
+      "title": "Self-Contained Offline Verifier HTML",
+      "relPath": "PROOF-OF-NOTHING.html",
+      "kind": "html",
+      "notes": "Single-file HTML with all 5 proofs embedded inline for zero-network verification.",
+      "byteLength": 1108463,
+      "sha256Hex": "1de40abc5f28678283387e6fbe90920e23d06c50fba2cd6e1f7d62f01a2e20c3",
+      "blake3Hex": "13035a67da867e657b34bbafd53a57fcdc9ddb0d20af43a85827466a1a62ee91"
+    },
+    {
+      "id": "app-icon",
+      "platform": "Windows Icon Asset",
+      "title": "Multi-Resolution Bundled Desktop Icon (32x32 + 64x64 .ico)",
+      "relPath": "assets/app-icon.ico",
+      "kind": "asset",
+      "notes": "RGBA PNG-in-ICO cryptographic seal icon embedded into Windows .exe builds.",
+      "byteLength": 583,
+      "sha256Hex": "87ba3ce8fec26cd8dac05ccea4170acac379bc2a028a503749de983db121bbcb",
+      "blake3Hex": "bda8be9b4c8b5f9a78f659afa048ee8f9f13dc8c8e03aab055a02fee167bc19a"
+    }
+  ]
+}

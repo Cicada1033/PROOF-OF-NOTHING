@@ -1,0 +1,68 @@
+name: Deploy PROOF-OF-NOTHING to GitHub Pages (sha-256)
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (SHA-1 & SHA-256 Git compatible)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          find . -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+          AUTH_HEADER=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')
+          git -c protocol.version=2 \
+            -c http.extraheader="AUTHORIZATION: basic ${AUTH_HEADER}" \
+            clone --depth=1 --no-tags --branch "${GITHUB_REF_NAME}" \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" .
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run pre-build sanitization audit
+        run: npm run sanitize:check
+
+      - name: Verify ZKP checksums and proofs
+        run: |
+          sha256sum -c CHECKSUMS.sha256
+          node scripts/verify.mjs
+
+      - name: Build releases, SHA256SUMS, and static GitHub Pages bundle
+        run: |
+          npm run release
+          sha256sum -c SHA256SUMS
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,60 @@
+{
+  "schema": "proof-of-nothing-nist-fips186-2-audit-v1",
+  "curves": [
+    {
+      "name": "P-192",
+      "oid": "1.2.840.10045.3.1.1",
+      "bitLength": 192,
+      "seedHex": "3045AE6FC8422F64ED579528D38120EAE12196D5",
+      "derivedCHex": "3099D2BBBFCB2538542DCD5FB078B6EF5F3D6FE2C745DE65",
+      "expectedCHex": "3099D2BBBFCB2538542DCD5FB078B6EF5F3D6FE2C745DE65",
+      "curveEquationB2CEquivNeg27ModP": true,
+      "verified": true,
+      "claimedTimestampNote": "Also ANSI X9.62 prime192v1; claimed 1997 lrand48 timestamp"
+    },
+    {
+      "name": "P-224",
+      "oid": "1.3.132.0.33",
+      "bitLength": 224,
+      "seedHex": "BD71344799D5C7FCDC45B59FA3B9AB8F6A948BC5",
+      "derivedCHex": "5B056C7E11DD68F40469EE7F3C7A7D74F7D121116506D031218291FB",
+      "expectedCHex": "5B056C7E11DD68F40469EE7F3C7A7D74F7D121116506D031218291FB",
+      "curveEquationB2CEquivNeg27ModP": true,
+      "verified": true,
+      "claimedTimestampNote": "New in FIPS 186-2; claimed 1997-98 lrand48 timestamp"
+    },
+    {
+      "name": "P-256",
+      "oid": "1.2.840.10045.3.1.7",
+      "bitLength": 256,
+      "seedHex": "C49D360886E704936A6678E1139D26B7819F7E90",
+      "derivedCHex": "7EFBA1662985BE9403CB055C75D4F7E0CE8D84A9C5114ABCAF3177680104FA0D",
+      "expectedCHex": "7EFBA1662985BE9403CB055C75D4F7E0CE8D84A9C5114ABCAF3177680104FA0D",
+      "curveEquationB2CEquivNeg27ModP": true,
+      "verified": true,
+      "claimedTimestampNote": "Also ANSI X9.62 prime256v1; claimed Aug 16, 1997 candidate #1,842"
+    },
+    {
+      "name": "P-384",
+      "oid": "1.3.132.0.34",
+      "bitLength": 384,
+      "seedHex": "A335926AA319A27A1D00896A6773A4827ACDAC73",
+      "derivedCHex": "79D1E655F868F02FFF48DCDEE14151DDB80643C1406D0CA10DFE6FC52009540A495E8042EA5F744F6E184667CC722483",
+      "expectedCHex": "79D1E655F868F02FFF48DCDEE14151DDB80643C1406D0CA10DFE6FC52009540A495E8042EA5F744F6E184667CC722483",
+      "curveEquationB2CEquivNeg27ModP": true,
+      "verified": true,
+      "claimedTimestampNote": "New in FIPS 186-2; claimed 1997-98 lrand48 timestamp"
+    },
+    {
+      "name": "P-521",
+      "oid": "1.3.132.0.35",
+      "bitLength": 521,
+      "seedHex": "D09E8800291CB85396CC6717393284AAA0DA64BA",
+      "derivedCHex": "B48BFA5F420A34949539D2BDFC264EEEEB077688E44FBF0AD8F6D0EDB37BD6B533281000518E19F1B9FFBE0FE9ED8A3C2200B8F875E523868C70C1E5BF55BAD637",
+      "expectedCHex": "00B48BFA5F420A34949539D2BDFC264EEEEB077688E44FBF0AD8F6D0EDB37BD6B533281000518E19F1B9FFBE0FE9ED8A3C2200B8F875E523868C70C1E5BF55BAD637",
+      "curveEquationB2CEquivNeg27ModP": true,
+      "verified": true,
+      "claimedTimestampNote": "New in FIPS 186-2; claimed 1997-98 lrand48 timestamp"
+    }
+  ]
+}

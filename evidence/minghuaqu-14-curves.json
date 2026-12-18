@@ -1,0 +1,164 @@
+{
+  "schema": "proof-of-nothing-minghuaqu-dataset-v1",
+  "signatureAscii": "MinghuaQu",
+  "signatureHex": "4D696E676875615175",
+  "totalCurves": 14,
+  "byteAlignedCount": 5,
+  "nibbleShiftedCount": 9,
+  "curves": [
+    {
+      "name": "c2pnb163v3",
+      "oid": "1.2.840.10045.3.0.3",
+      "field": "GF(2^163)",
+      "alignment": "Byte-aligned",
+      "nibbleOffset": 12,
+      "bitShift": 40,
+      "seedHex": "50CBF1D95CA94D696E676875615175F16A36A3B8",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb239v1",
+      "oid": "1.2.840.10045.3.0.11",
+      "field": "GF(2^239)",
+      "alignment": "Byte-aligned",
+      "nibbleOffset": 6,
+      "bitShift": 64,
+      "seedHex": "D34B9A4D696E676875615175CA71B920BFEFB05D",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb239v3",
+      "oid": "1.2.840.10045.3.0.13",
+      "field": "GF(2^239)",
+      "alignment": "Byte-aligned",
+      "nibbleOffset": 6,
+      "bitShift": 64,
+      "seedHex": "9E076F4D696E676875615175E11E9FDD77F92041",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2onb239v4",
+      "oid": "1.2.840.10045.3.0.14",
+      "field": "GF(2^239)",
+      "alignment": "Byte-aligned",
+      "nibbleOffset": 10,
+      "bitShift": 48,
+      "seedHex": "F851638CFA4D696E67687561517556513841BFAC",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2onb239v5",
+      "oid": "1.2.840.10045.3.0.15",
+      "field": "GF(2^239)",
+      "alignment": "Byte-aligned",
+      "nibbleOffset": 6,
+      "bitShift": 64,
+      "seedHex": "2C04F44D696E676875615175C586B41F6CA150C9",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2pnb163v1",
+      "oid": "1.2.840.10045.3.0.1",
+      "field": "GF(2^163)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 21,
+      "bitShift": 4,
+      "seedHex": "D2C0FB15760860DEF1EEF4D696E6768756151754",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2pnb163v2",
+      "oid": "1.2.840.10045.3.0.2",
+      "field": "GF(2^163)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "53814C050D44D696E67687561517580CA4E29FFD",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb191v1",
+      "oid": "1.2.840.10045.3.0.5",
+      "field": "GF(2^191)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "4E13CA542744D696E67687561517552F279A8C84",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb191v2",
+      "oid": "1.2.840.10045.3.0.6",
+      "field": "GF(2^191)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "0871EF2FEF24D696E6768756151758BEE0D95C15",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb191v3",
+      "oid": "1.2.840.10045.3.0.7",
+      "field": "GF(2^191)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "E053512DC684D696E676875615175067AE786D1F",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2onb191v4",
+      "oid": "1.2.840.10045.3.0.8",
+      "field": "GF(2^191)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "A399387EAE54D696E6768756151750E58B416D57",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2onb191v5",
+      "oid": "1.2.840.10045.3.0.9",
+      "field": "GF(2^191)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 13,
+      "bitShift": 36,
+      "seedHex": "2D88F7BC545794D696E676875615175973391555",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb239v2",
+      "oid": "1.2.840.10045.3.0.12",
+      "field": "GF(2^239)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "2AA6982FDFA4D696E676875615175D266727277D",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    },
+    {
+      "name": "c2tnb359v1",
+      "oid": "1.2.840.10045.3.0.18",
+      "field": "GF(2^359)",
+      "alignment": "4-bit nibble-shifted",
+      "nibbleOffset": 11,
+      "bitShift": 44,
+      "seedHex": "2B354920B724D696E67687561517585BA1332DC6",
+      "extractedHex": "4D696E676875615175",
+      "decodedAscii": "MinghuaQu"
+    }
+  ]
+}

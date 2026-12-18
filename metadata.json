@@ -1,0 +1,6 @@
+{
+  "name": "PROOF-OF-NOTHING",
+  "description": "Cryptographic forensic dossier, NIST & ANSI X9.62 seed provenance audit, and in-browser ZKBoo 3-Party MPC + NIST P-256 Pedersen Sigma zero-knowledge proof verifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "nist-seed-zkp-repo-manifest/v1",
+  "bundleId": "zkbundle-5p-142464f48e",
+  "generatedAtIso": "2026-12-10T05:08:27.100Z",
+  "bountyReference": "https://words.filippo.io/seeds-bounty/",
+  "secretPreimageRedacted": true,
+  "proofCount": 5,
+  "merkleRootSha256": "142464f48e67647e8bba4d3e58048fcebd01ecd0c8cc62e35dc34ac2782422a1",
+  "bundleFile": {
+    "repoPath": "bundle/nist-seeds-zkbundle-5p-142464f48e.zkbundle.json",
+    "byteLength": 1105272,
+    "sha256Hex": "fe0dfbdb516873b59918cf8ce41c4cae4201d241eb7adaca319bbdb61f28b307",
+    "blake3Hex": "a4313d49262536a5c4ced0fa46cd8eddee4bcc8b068dd893a80b793be7ebd0e5"
+  },
+  "proofs": [
+    {
+      "index": 0,
+      "proofId": "zkp-b8a27f70-332622b9",
+      "repoPath": "proofs/01-custom-zkp-b8a27f70-332622b9.zkproof.json",
+      "file": "proofs/01-custom-zkp-b8a27f70-332622b9.zkproof.json",
+      "targetCurveOrId": "CUSTOM",
+      "targetDigestHex": "b8a27f70c7fd071e04bc62f43f0477783b3a5925",
+      "circuitProfileCode": "CIRCUIT-01",
+      "circuitProfileLabel": "Sealed Verification Circuit #1",
+      "rounds": 12,
+      "byteLength": 219837,
+      "sha256Hex": "10f6d29a0348b2f1e5ce12efbc9e9d8340dcc4ff375b5ce49099015296fc6024",
+      "blake3Hex": "e2f353a2b62bfb28dcf45d6aae80f5b98e6ab356741d46c38998a2ee98ed6fae"
+    },
+    {
+      "index": 1,
+      "proofId": "zkp-4c9182be-ec7b157a",
+      "repoPath": "proofs/02-custom-zkp-4c9182be-ec7b157a.zkproof.json",
+      "file": "proofs/02-custom-zkp-4c9182be-ec7b157a.zkproof.json",
+      "targetCurveOrId": "CUSTOM",
+      "targetDigestHex": "4c9182beef9e72da9243816f052ece6c075d4bbb",
+      "circuitProfileCode": "CIRCUIT-02",
+      "circuitProfileLabel": "Sealed Verification Circuit #2",
+      "rounds": 12,
+      "byteLength": 219843,
+      "sha256Hex": "e6c0276d96067d0108def05012b9964a1600afab2a082fe84bacb02245f08460",
+      "blake3Hex": "2e61aa9bc0a574878a92aad438abe0607f5a35747a66cb914e967b31abf42fb2"
+    },
+    {
+      "index": 2,
+      "proofId": "zkp-d5e0bd1e-a461f100",
+      "repoPath": "proofs/03-custom-zkp-d5e0bd1e-a461f100.zkproof.json",
+      "file": "proofs/03-custom-zkp-d5e0bd1e-a461f100.zkproof.json",
+      "targetCurveOrId": "CUSTOM",
+      "targetDigestHex": "d5e0bd1ed4f3c7b54e7aedc728c2910c1b31a220",
+      "circuitProfileCode": "CIRCUIT-03",
+      "circuitProfileLabel": "Sealed Verification Circuit #3",
+      "rounds": 12,
+      "byteLength": 217550,
+      "sha256Hex": "1e334495c5c3d78a392d76f79a6f0b4705e9eb458a008c63ece408dfeb2a8acc",
+      "blake3Hex": "0b2b53768ff8953d5373eb76b1e88c1e1e8cdbcf935e61fcefdb59a044689cf8"
+    },
+    {
+      "index": 3,
+      "proofId": "zkp-0b1a41b3-5ee4a656",
+      "repoPath": "proofs/04-custom-zkp-0b1a41b3-5ee4a656.zkproof.json",
+      "file": "proofs/04-custom-zkp-0b1a41b3-5ee4a656.zkproof.json",
+      "targetCurveOrId": "CUSTOM",
+      "targetDigestHex": "0b1a41b373ea3deb9f95c9e29e0937177250d8a7",
+      "circuitProfileCode": "CIRCUIT-04",
+      "circuitProfileLabel": "Sealed Verification Circuit #4",
+      "rounds": 12,
+      "byteLength": 219858,
+      "sha256Hex": "de58be82486794754b242ffc97980a3d5d2980593e11ae5f60b8376af1c8115b",
+      "blake3Hex": "dbe9ea914a16995bc6b9dda2154fd231669a3996efce3a5b35d58d1cf76b2e5a"
+    },
+    {
+      "index": 4,
+      "proofId": "zkp-b1324b4e-3f69f46e",
+      "repoPath": "proofs/05-custom-zkp-b1324b4e-3f69f46e.zkproof.json",
+      "file": "proofs/05-custom-zkp-b1324b4e-3f69f46e.zkproof.json",
+      "targetCurveOrId": "CUSTOM",
+      "targetDigestHex": "b1324b4e7d4857fe810b7e4c218b17dbf8ef87d3",
+      "circuitProfileCode": "CIRCUIT-05",
+      "circuitProfileLabel": "Sealed Verification Circuit #5",
+      "rounds": 12,
+      "byteLength": 219857,
+      "sha256Hex": "1749ac08bb6140f8f527b23245746c050aa472d5434956880f43dc0ea4751aaf",
+      "blake3Hex": "ea11fe8781c70ef451b5d389b117a6f912a1447c05c34c4e2fdd4e81ff6d9da6"
+    }
+  ]
+}
